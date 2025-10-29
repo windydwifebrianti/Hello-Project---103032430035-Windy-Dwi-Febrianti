@@ -1,3 +1,4 @@
+//algoritma untuk mencari bilangan ganjil dan bilangan genap
 package main 
 
 import "fmt"
